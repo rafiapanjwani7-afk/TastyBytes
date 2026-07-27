@@ -1,0 +1,313 @@
+/* --- BASE & BODY STYLING --- */
+body {
+  background-color: #faf7f2; /* Warm Creamy Beige */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding-top: 56px; /* Fits compact navbar */
+}
+
+main {
+  flex: 1;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+/* --- NAVBAR SLIM & COMPACT STYLING --- */
+.navbar {
+  padding-top: 8px !important;
+  padding-bottom: 8px !important;
+  min-height: 56px;
+}
+
+.navbar-nav .nav-link {
+  padding-top: 4px !important;
+  padding-bottom: 4px !important;
+}
+
+.navbar-brand {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* Navbar Links Clear & Bold Text */
+.navbar-dark .navbar-nav .nav-link {
+  color: #ffffff !important;
+  font-weight: 600;
+  opacity: 1 !important;
+  font-size: 1.05rem;
+  transition: color 0.3s ease;
+}
+
+/* Hover & Active State */
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+  color: #ffc107 !important; /* Bright Gold */
+}
+
+/* --- HERO SECTION --- */
+/* .hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat;
+  color: #fff;
+  padding: 100px 20px;
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */
+ /* --- HERO SECTION PERFECT BACKGROUND FIT --- */
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+    url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=1200&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center 25%; /* Kitchen overlay aur faces visual balance mein rahenge */
+  background-repeat: no-repeat;
+  color: #fff;
+  padding: 70px 20px;
+  min-height: auto; /* Height fixed nahi rakhenge taake height me zoom/crop na ho */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Jab Screen Badi ya Choti ho to height auto-adjust ho */
+@media (max-width: 991px) {
+  .hero-section {
+    padding: 50px 15px; /* Top and bottom padding tight karein */
+    background-position: center 15%; /* Image thodi upar shift ho jayegi */
+  }
+}
+
+/* --- RECIPE CARDS --- */
+.card {
+  border: none !important;
+  border-radius: 16px;
+  background-color: #ffffff !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.fav-btn {
+  font-size: 1.2rem;
+  border: none;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s;
+}
+
+.fav-btn:hover {
+  transform: scale(1.15);
+}
+
+.hover-link:hover {
+  color: #dc3545 !important;
+}
+
+/* --- SEARCH BAR & SELECT DROPDOWN --- */
+.input-group {
+  border-radius: 8px;
+  overflow: hidden;
+  transition: all 0.2s ease-in-out;
+  border: 1px solid #dee2e6;
+}
+
+.input-group .input-group-text,
+.input-group .form-control {
+  border: none !important;
+}
+
+.input-group .form-control:focus {
+  box-shadow: none !important;
+}
+
+.input-group:focus-within {
+  border-color: #dc3545 !important;
+  box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25) !important;
+}
+
+.form-select {
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+  padding: 10px 15px;
+  transition: all 0.2s ease-in-out;
+}
+
+.form-select:focus {
+  border-color: #dc3545 !important;
+  box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25) !important;
+  outline: none;
+}
+
+/* --- CUSTOM DROPDOWN --- */
+.custom-dropdown-menu {
+  max-height: 250px;
+  overflow-y: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.custom-dropdown-menu .dropdown-item:hover,
+.custom-dropdown-menu .dropdown-item:focus,
+.custom-dropdown-menu .dropdown-item.active {
+  background-color: #dc3545 !important;
+  color: #ffffff !important;
+}
+
+/* --- SWEETALERT MODAL UI FIX --- */
+.swal2-container {
+  z-index: 99999 !important;
+}
+
+.swal2-popup {
+  border-radius: 20px !important;
+  padding: 20px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25) !important;
+}
+
+.swal2-title {
+  color: #dc3545 !important;
+  font-weight: 700 !important;
+  font-size: 1.8rem !important;
+}
+
+.swal2-styled.swal2-confirm {
+  background-color: #dc3545 !important;
+  border-radius: 8px !important;
+  padding: 10px 25px !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+}
+
+.swal2-styled.swal2-confirm:hover {
+  background-color: #bb2d3b !important;
+}
+
+/* --- FOOTER --- */
+footer {
+  background-color: #2b2523 !important;
+  color: #f8f9fa;
+}
+
+/* --- 850px RESPONSIVE BREAKPOINT --- */
+@media (max-width: 850px) {
+  .navbar-expand-custom .navbar-toggler {
+    display: block !important;
+  }
+
+  .navbar-expand-custom .navbar-collapse {
+    display: none !important;
+  }
+
+  .navbar-expand-custom .navbar-collapse.show {
+    display: block !important;
+    background-color: #dc3545;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-top: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  }
+
+  .navbar-nav .nav-link {
+    color: #ffffff !important;
+    font-size: 1.05rem;
+    padding: 6px 0 !important;
+  }
+
+  .navbar-nav .nav-link:hover,
+  .navbar-nav .nav-link.active {
+    color: #ffc107 !important;
+  }
+}
+
+@media (min-width: 851px) {
+  .navbar-expand-custom .navbar-toggler {
+    display: none !important;
+  }
+
+  .navbar-expand-custom .navbar-collapse {
+    display: flex !important;
+    flex-basis: auto;
+  }
+
+  .navbar-expand-custom .navbar-nav {
+    flex-direction: row;
+    gap: 15px;
+  }
+}
+/*about section*/
+
+ /* --- ABOUT HERO SECTION HEIGHT FIX --- */
+ /* Navbar aur About Hero ke darmiyan ka gap khatam karne ke liye */
+/* body > main > section.about-hero:first-child {
+  margin-top: -50px; /* Is value ko apne hisab se adjust kar sakti hain }*/
+.about-hero {
+  background: linear-gradient(rgba(220, 53, 69, 0.88), rgba(180, 40, 54, 0.92)),
+    url('https://images.unsplash.com/photo-1498837167922-ddd27525d352?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat;
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  
+  /* Yahan padding increase kar di hai taake height barh jaye */
+  padding-top: 100px !important;
+  padding-bottom: 100px !important;
+}
+
+/* Feature Card Icons */
+.feature-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+/* Image Wrapper Card */
+.about-card-img {
+  transition: transform 0.3s ease;
+}
+
+.about-card-img:hover {
+  transform: translateY(-5px);
+}
+
+/* Typography Tweaks */
+.fs-7 {
+  font-size: 0.9rem;
+}
+/* --- CUSTOM CONTACT FORM INPUT THEME --- */
+.contact-form-control,
+#contactForm .form-control {
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+  padding: 12px 15px;
+  transition: all 0.3s ease;
+}
+
+/* Focus hone par Red Border aur Soft Glow aayega */
+#contactForm .form-control:focus {
+  border-color: #dc3545 !important;
+  box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25) !important;
+}
+/* Footer Social Icons Hover Effect */
+.hover-link:hover {
+  color: #dc3545 !important;
+  transition: color 0.3s ease;
+}

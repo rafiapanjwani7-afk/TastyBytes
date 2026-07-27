@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - TastyBytes</title>
+
+    <!-- Bootstrap CSS -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="tsparticles"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-custom navbar-dark bg-danger fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#">🍳 TastyBytes</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-center gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link active fw-semibold" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html" id="aboutBtn">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-semibold" href="index.html#recipes-section">Recipes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-semibold" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main class="py-5">
+        <!-- Hero Banner -->
+        <section class="about-hero text-center py-5 mb-5 text-white">
+            <div class="container py-3">
+                <h1 class="display-4 fw-bold mb-3">About TastyBytes</h1>
+                <p class="lead col-md-8 mx-auto opacity-90">
+                    Your ultimate digital kitchen assistant designed to make cooking easy, fun, and accessible for
+                    everyone.
+                </p>
+            </div>
+        </section>
+
+        <!-- Our Mission Section -->
+        <section class="container mb-5">
+            <div class="row align-items-center g-4">
+                <div class="col-md-6">
+                    <div class="p-2">
+                        <span class="badge bg-danger mb-2 px-3 py-2 rounded-pill fs-7">Our Mission</span>
+                        <h2 class="fw-bold text-dark mb-3">Cooking Made Simple & Exciting</h2>
+                        <p class="text-secondary">
+                            TastyBytes was created with a simple goal: to eliminate the daily question of <em>"What
+                                should I cook today?"</em>. Whether you are a beginner looking for quick 15-minute meals
+                            or an experienced cook exploring global cuisines, we bring step-by-step instructions right
+                            to your fingertips.
+                        </p>
+                        <p class="text-secondary">
+                            From instant ingredient lists to interactive features like our <strong>Surprise Me!</strong>
+                            dish generator, we make meal prep a delight.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 text-center">
+                    <div class="about-card-img p-3 shadow-sm rounded-4 bg-white">
+                        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=800&auto=format&fit=crop"
+                            class="img-fluid rounded-3" alt="Cooking Mission">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Counters / Stats Section -->
+        <section class="bg-white py-5 mb-5 border-top border-bottom shadow-sm">
+            <div class="container">
+                <div class="row text-center g-4">
+                    <div class="col-md-4">
+                        <h2 class="fw-bold text-danger display-5 count-num" data-target="150">0</h2>
+                        <p class="text-muted fw-semibold mb-0">Delicious Recipes</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h2 class="fw-bold text-danger display-5 count-num" data-target="25">0</h2>
+                        <p class="text-muted fw-semibold mb-0">Global Cuisines</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h2 class="fw-bold text-danger display-5 count-num" data-target="100">0</h2>
+                        <p class="text-muted fw-semibold mb-0">% Free & Open Source</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Features Section -->
+        <section class="container mb-5">
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Why Choose TastyBytes?</h2>
+                <p class="text-muted">Built for food lovers and home chefs</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card p-4 text-center h-100 shadow-sm border-0">
+                        <div class="feature-icon mb-3">🔍</div>
+                        <h5 class="fw-bold mb-2">Smart Search</h5>
+                        <p class="text-muted fs-7 mb-0">Find recipes instantly by name or filter through various
+                            cuisines effortlessly.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-4 text-center h-100 shadow-sm border-0">
+                        <div class="feature-icon mb-3">🎲</div>
+                        <h5 class="fw-bold mb-2">Surprise Me!</h5>
+                        <p class="text-muted fs-7 mb-0">Indecisive? Let our random recipe generator pick a delicious
+                            dish for you in one click.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card p-4 text-center h-100 shadow-sm border-0">
+                        <div class="feature-icon mb-3">❤️</div>
+                        <h5 class="fw-bold mb-2">Save Favorites</h5>
+                        <p class="text-muted fs-7 mb-0">Bookmark your favorite recipes locally to access them whenever
+                            you need them.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="text-white pt-5 pb-4 mt-auto">
+        <div class="container text-center text-md-start">
+            <div class="row g-4">
+                <div class="col-md-4 mx-auto">
+                    <h5 class="text-danger fw-bold mb-3">🍳 TastyBytes</h5>
+                    <p class="text-secondary small">Your ultimate cooking companion powered live by API & SweetAlert2.
+                    </p>
+
+                    <!-- Social Icons -->
+                    <div class="d-flex gap-3 fs-5 mt-3">
+                        <a href="#" class="text-secondary hover-link"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-secondary hover-link"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-secondary hover-link"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3 mx-auto">
+                    <h6 class="text-uppercase fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="index.html"
+                                class="text-secondary text-decoration-none hover-link">Home</a></li>
+                        <li class="mb-2"><a href="about.html"
+                                class="text-secondary text-decoration-none hover-link">About</a></li>
+                        <li class="mb-2"><a href="contact.html"
+                                class="text-secondary text-decoration-none hover-link">Contact</a></li>
+                        <li class="mb-2"><a href="index.html#recipes-section"
+                                class="text-secondary text-decoration-none hover-link">Recipes</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mx-auto">
+                    <h6 class="text-uppercase fw-bold mb-3">Newsletter</h6>
+                    <div class="input-group input-group-sm">
+                        <input type="email" class="form-control" placeholder="Enter email">
+                        <button class="btn btn-danger" type="button">Join</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 text-secondary opacity-25">
+            <p class="small text-secondary text-center mb-0">© 2026 TastyBytes Recipe Hub.</p>
+        </div>
+    </footer>
+
+    <!-- JS SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- tsParticles CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.0/tsparticles.bundle.min.js"></script>
+    <script src="about.js"></script>
+</body>
+
+</html>
