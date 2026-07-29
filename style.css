@@ -311,3 +311,8 @@ footer {
   color: #dc3545 !important;
   transition: color 0.3s ease;
 }
+/* --- HORIZONTAL SCROLL FIX --- */
+html, body {
+  width: 100%;
+  overflow-x: hidden !important;
+}
